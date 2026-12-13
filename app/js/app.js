@@ -250,8 +250,10 @@
     if (e.target.id === 'sort') { st.sort = e.target.value; render(); }
     if (e.target.id === 'rxFile' && e.target.files[0]) { st.rx = await readRx(e.target.files[0]); saveRec({ type: 'rx', name: st.rx.name, size: e.target.files[0].size, data: st.rx.data }); toast(t('toastRx')); render(); renderCart(); e.target.value = ''; }
     if (e.target.id === 'recFile' && e.target.files[0]) { const f = e.target.files[0], r = await readRx(f); toast(saveRec({ type: /report|lab/i.test(f.name) ? 'report' : 'rx', name: f.name, size: f.size, data: r.data }) ? t('recSaved') : t('recFull')); render(); e.target.value = ''; }
+    if (e.target.id === 'pc' && $('#placeBtn')) { const ok = /^211/.test(e.target.value.trim()), ex = document.querySelector('input[name=dlv][value=Express]'); if (ex) { ex.disabled = !ok; if (!ok && ex.checked) { ex.checked = false; const sd = document.querySelector('input[name=dlv][value=Standard]'); if (sd) sd.checked = true; st.delivery = 'Standard'; } } const T = totals(); $('#placeBtn').textContent = t('placeOrder') + ' · ' + inr(T.total); }
     if (e.target.name === 'dlv') { st.delivery = e.target.value; const T = totals(); $('#placeBtn').textContent = t('placeOrder') + ' · ' + inr(T.total); renderCart(); }
   });
+  document.addEventListener('input', e => { if (e.target.id === 'pc' && $('#placeBtn') && e.target.value.trim().length === 6) e.target.dispatchEvent(new Event('change', { bubbles: true })); });
   document.addEventListener('submit', async e => {
     const f = e.target; if (!['lf', 'pf', 'cf'].includes(f.id) && !f.dataset.partner) return; e.preventDefault();
     if (f.id === 'lf') {
