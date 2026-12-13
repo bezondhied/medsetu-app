@@ -1,5 +1,5 @@
 /* MedSetu service worker: caches the app shell so it opens offline; API calls always go to the network. */
-const CACHE = 'medsetu-v5';
+const CACHE = 'medsetu-v6';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/config.js', 'js/i18n.js', 'js/demo-data.js', 'js/api.js', 'js/app.js', 'js/admin.js', 'js/chemist.js',
   'assets/logo-mark.png', 'assets/logo-mark-light.png', 'assets/icon-192.png', 'assets/icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
