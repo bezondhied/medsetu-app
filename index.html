@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedSetu website</title>
+<meta name="claude:search" content="Bilingual Hindi and English company website for MedSetu, a healthcare technology and distribution ecosystem launching in Prayagraj and nearby Uttar Pradesh towns and villages. Visitors read about medicine delivery, lab tests, doctor consults, partner chemists and doctors, coverage and expansion, and the partners behind it. Navy and teal design with a river-and-bridge map of the Prayagraj cluster.">
+<link rel="icon" href="assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1520);--soft:light-dark(#eef7f5,#0f2230);--ink:light-dark(#0f273e,#e6eef5);--mut:light-dark(#566a7c,#9fb2c2);--line:light-dark(#e1e9ee,#1f3245);--navy:#0f273e;--teal:#09a696;--mint:#5fe0cb;--card:light-dark(#fff,#11202f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans","Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+html[lang=hi] body{font-family:"Noto Sans Devanagari","Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em}html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.3;letter-spacing:0}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:12px;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border:0}
+.btn.ghost{background:transparent;border:1.5px solid currentColor}
+section{padding:72px 0}
+.kick{color:var(--teal);font-weight:700;font-size:15px;margin:0 0 10px}
+h2{font-size:clamp(28px,3.6vw,44px);max-width:22ch}
+.lead{color:var(--mut);max-width:62ch;margin:14px 0 0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hb{display:flex;align-items:center;gap:18px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font:800 24px "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em}.logo b i{font-style:normal;color:var(--teal)}
+.logo img{width:58px;height:auto}
+.mk-l{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mk-d{display:none}:root:not([data-theme=light]) .mk-l{display:block}}:root[data-theme=dark] .mk-d{display:none}:root[data-theme=dark] .mk-l{display:block}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;color:var(--mut)}nav a:hover{color:var(--ink);background:var(--soft)}
+.lang{min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:transparent;font-family:"Noto Sans Devanagari","Plus Jakarta Sans",sans-serif;font-weight:600}
+.hcta{min-height:44px;padding:0 16px;font-size:15px}
+@media(max-width:900px){nav{display:none}.lang{margin-left:auto}}@media(max-width:420px){.hcta{display:none}}
+</style>
+<header><div class="w hb">
+  <a class="logo" href="#top" aria-label="MedSetu home"><img class="mk-d" src="assets/mark.png" alt=""><img class="mk-l" src="assets/mark-light.png" alt=""><b>Med<i>Setu</i></b></a>
+  <nav>
+    <a href="#services" data-hi="सेवाएँ">Services</a><a href="#how" data-hi="कैसे काम करता है">How it works</a><a href="#coverage" data-hi="क्षेत्र">Coverage</a>
+    <a href="#partners" data-hi="साझेदार">Partners</a><a href="#join" data-hi="जुड़ें">Join us</a><a href="#faq" data-hi="सवाल">FAQ</a>
+  </nav>
+  <button class="lang" id="lang">हिंदी</button>
+  <a class="btn hcta" href="app/#medicines" data-hi="दवा ऑर्डर करें">Order medicines</a>
+</div></header>
+
+<style>
+.hero{background:radial-gradient(900px 500px at 80% 30%,#09a69640,transparent 60%),var(--navy);color:#fff;padding:64px 0 72px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px);max-width:15ch}
+.hero p{font-size:19px;color:#d6e4ec;max-width:48ch;margin:18px 0 0}
+.badge{display:inline-block;background:#ffffff14;border:1px solid #ffffff2a;color:var(--mint);font-weight:700;font-size:14px;border-radius:99px;padding:6px 14px;margin-bottom:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .ghost{color:#fff}
+.by{margin-top:26px;font-size:14px;color:#a9c0cf}.by b{color:#fff}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 13px "Plus Jakarta Sans","Noto Sans Devanagari",sans-serif;fill:#e6f1f5}
+.map .big{font-size:16px;font-weight:800;fill:#fff}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="top"><div class="w">
+  <div>
+    <span class="badge" data-hi="प्रयागराज में लॉन्च हो रहा है">Launching in Prayagraj</span>
+    <h1 data-hi="तकनीक से जुड़ती स्वास्थ्य सेवा">Connecting Healthcare Through Technology</h1>
+    <p data-hi="दवाइयाँ, लैब टेस्ट और डॉक्टर परामर्श, प्रयागराज और आस-पास के हर शहर और गाँव तक। स्थानीय केमिस्ट और डॉक्टरों के नेटवर्क के साथ।">Medicines, lab tests and doctor consults for every town and village around Prayagraj, delivered through a network of local chemists and doctors.</p>
+    <div class="cta"><a class="btn" href="app/#medicines" data-hi="MedSetu ऐप खोलें">Open the MedSetu app</a><a class="btn ghost" href="#services" data-hi="हमारी सेवाएँ">Our services</a></div>
+    <div class="by"><span data-hi="Bezond Hied द्वारा संचालित">Powered by <b>Bezond Hied</b></span> · <span data-hi="Horizon के साथ तकनीकी साझेदारी">In technology partnership with <b>Horizon</b></span></div>
+  </div>
+  <svg class="map" viewBox="0 0 560 440" role="img" aria-label="Map of the Prayagraj cluster: Prayagraj at the centre, connected to Kaushambi, Fatehpur, Pratapgarh, Jaunpur, Varanasi and Mirzapur">
+    <defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#09a696" stop-opacity=".35"/><stop offset="1" stop-color="#09a696" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="250" cy="235" r="200" fill="url(#g)"/>
+    <path d="M10 150 C120 170 190 205 250 235 S420 300 550 330" fill="none" stroke="#4fb3e8" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+    <path d="M30 330 C110 300 190 270 250 235" fill="none" stroke="#86d3c4" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+    <g stroke="#5fe0cb" stroke-width="2.5" fill="none" stroke-dasharray="2 7" stroke-linecap="round">
+      <path d="M250 235 Q190 150 120 120"/><path d="M250 235 Q150 200 70 215"/><path d="M250 235 Q300 140 330 95"/>
+      <path d="M250 235 Q360 170 430 150"/><path d="M250 235 Q390 240 480 265"/><path d="M250 235 Q330 330 380 365"/>
+    </g>
+    <g fill="#fff"><circle cx="160" cy="300" r="4"/><circle cx="205" cy="170" r="4"/><circle cx="300" cy="300" r="4"/><circle cx="340" cy="200" r="4"/><circle cx="180" cy="245" r="4"/><circle cx="420" cy="320" r="4"/><circle cx="95" cy="160" r="4"/><circle cx="280" cy="150" r="4"/></g>
+    <g fill="#09a696" stroke="#fff" stroke-width="3">
+      <circle cx="120" cy="120" r="10"/><circle cx="70" cy="215" r="10"/><circle cx="330" cy="95" r="10"/><circle cx="430" cy="150" r="10"/><circle cx="480" cy="265" r="10"/><circle cx="380" cy="365" r="10"/>
+    </g>
+    <circle cx="250" cy="235" r="22" fill="#5fe0cb" stroke="#fff" stroke-width="4"/>
+    <path d="M238 240 Q250 220 262 240" fill="none" stroke="#0f273e" stroke-width="3.5" stroke-linecap="round"/><path d="M250 224v-8M246 220h8" stroke="#0f273e" stroke-width="3" stroke-linecap="round"/>
+    <text class="big" x="250" y="282" text-anchor="middle" data-hi="प्रयागराज">Prayagraj</text>
+    <text x="120" y="100" text-anchor="middle" data-hi="कौशाम्बी">Kaushambi</text><text x="70" y="195" text-anchor="middle" data-hi="फ़तेहपुर">Fatehpur</text>
+    <text x="330" y="75" text-anchor="middle" data-hi="प्रतापगढ़">Pratapgarh</text><text x="440" y="130" text-anchor="middle" data-hi="जौनपुर">Jaunpur</text>
+    <text x="480" y="295" text-anchor="middle" data-hi="वाराणसी">Varanasi</text><text x="380" y="395" text-anchor="middle" data-hi="मिर्ज़ापुर">Mirzapur</text>
+    <text x="40" y="140" fill="#9fd4f0" style="fill:#9fd4f0;font-size:12px" data-hi="गंगा">Ganga</text><text x="40" y="350" style="fill:#b6e6dc;font-size:12px" data-hi="यमुना">Yamuna</text>
+    <g transform="translate(345 40)"><circle r="5" fill="#fff"/><text x="12" y="5" style="font-size:12px" data-hi="पिकअप पॉइंट वाले गाँव">Villages with pickup points</text></g>
+  </svg>
+</div></section>
+
+<style>
+.stats{background:var(--soft);padding:36px 0}
+.stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stats b{display:block;font-size:clamp(28px,3.5vw,40px);font-weight:800;color:var(--teal);letter-spacing:-.02em}
+.stats span{color:var(--mut);font-size:15px}
+.stats small{grid-column:1/-1;color:var(--mut);font-size:13px}
+@media(max-width:700px){.stats .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="stats"><div class="w">
+  <div><b>7</b><span data-hi="पहले साल में ज़िले">districts in the first year</span></div>
+  <div><b>350</b><span data-hi="गाँवों में पिकअप पॉइंट का लक्ष्य">villages targeted with pickup points</span></div>
+  <div><b data-hi="24–48 घंटे">24–48 hrs</b><span data-hi="शहर और गाँव तक डिलीवरी">delivery to towns and villages</span></div>
+  <div><b>100%</b><span data-hi="पर्चे वाले ऑर्डर फ़ार्मासिस्ट से जाँचे">prescription orders checked by a pharmacist</span></div>
+  <small data-hi="पहले साल के लक्ष्य, MedSetu व्यवसाय योजना से।">First-year targets from the MedSetu business plan.</small>
+</div></div>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 1px 2px #0f273e0d,0 10px 28px #0f273e10}
+.card h3{font-size:20px;margin:16px 0 8px}.card p{margin:0;color:var(--mut);font-size:16px}
+.ic{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center}
+.ic svg{width:28px;height:28px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card.dark{background:var(--navy);color:#fff;border-color:var(--navy)}.card.dark p{color:#c8d8e2}.card.dark .ic{background:#ffffff14}.card.dark .ic svg{stroke:var(--mint)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="services"><div class="w">
+  <p class="kick" data-hi="सेवाएँ">Services</p>
+  <h2 data-hi="एक ऐप में फ़ार्मेसी, लैब और डॉक्टर">Pharmacy, lab and doctor in one place</h2>
+  <p class="lead" data-hi="हिंदी और अंग्रेज़ी में चलने वाला MedSetu ऐप और वेबसाइट, जो किसी भी फ़ोन पर इंस्टॉल होता है।">One MedSetu app and website, in Hindi and English, that installs on any phone.</p>
+  <div class="grid">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg></div><h3 data-hi="दवाइयाँ घर तक">Medicines to your door</h3><p data-hi="ब्रांड या सॉल्ट से खोजें, पर्चा अपलोड करें और 24–48 घंटे में घर या गाँव के पिकअप पॉइंट पर पाएँ।">Search by brand or salt, upload a prescription, and receive it at home or at your village pickup point in 24–48 hours.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></div><h3 data-hi="घर पर लैब टेस्ट">Lab tests at home</h3><p data-hi="पार्टनर लैब के साथ घर से मुफ़्त सैंपल कलेक्शन और फ़ोन पर डिजिटल रिपोर्ट।">Free home sample collection with partner labs and digital reports on your phone.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3 data-hi="डॉक्टर परामर्श">Doctor consults</h3><p data-hi="MedSetu नेटवर्क के पंजीकृत डॉक्टरों से 15 मिनट में वीडियो, चैट या फ़ोन पर परामर्श।">Video, chat or phone consults in 15 minutes with registered doctors from the MedSetu network.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><h3 data-hi="नियमित दवा देखभाल">Chronic care</h3><p data-hi="डायबिटीज़, बीपी और थायरॉइड के मरीज़ों के लिए समय पर रीफ़िल, सस्ती जेनेरिक दवाएँ और केयर प्लान।">Timely refills, lower-cost generics and a care plan for diabetes, BP and thyroid patients.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3 data-hi="केमिस्ट को सप्लाई">Supply to chemists</h3><p data-hi="शहर और गाँव के केमिस्ट को भरोसेमंद होलसेल सप्लाई, जो MedSetu पिकअप पॉइंट भी बनते हैं।">Reliable wholesale supply for town and village chemists, who also become MedSetu pickup points.</p></div>
+    <div class="card dark"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0"/><path d="M2 12h20M12 2v3"/></svg></div><h3 data-hi="Horizon की तकनीक">Built by Horizon</h3><p data-hi="ग्राहक ऐप, फ़ार्मासिस्ट पैनल और पार्टनर टूल एक सुरक्षित प्लेटफ़ॉर्म पर, जहाँ हर कीमत और पर्चा सर्वर पर जाँचा जाता है।">Customer app, pharmacist panel and partner tools on one secure platform, with every price and prescription checked on the server.</p></div>
+  </div>
+</div></section>
+
+<style>
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;counter-reset:s}
+.steps div{position:relative;padding-top:58px}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
+.steps div:nth-child(2)::before{background:var(--teal)}
+.steps h3{font-size:19px;margin-bottom:6px}.steps p{margin:0;color:var(--mut);font-size:16px}
+@media(max-width:800px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="how" id="how"><div class="w">
+  <p class="kick" data-hi="कैसे काम करता है">How it works</p>
+  <h2 data-hi="ऑर्डर से दरवाज़े तक, चार कदम">From order to doorstep in four steps</h2>
+  <div class="steps">
+    <div><h3 data-hi="ऑर्डर करें">Order</h3><p data-hi="ऐप, वेबसाइट या व्हाट्सऐप पर दवा चुनें और पर्चे की फ़ोटो अपलोड करें।">Choose medicines in the app, on the website or on WhatsApp, and upload a photo of the prescription.</p></div>
+    <div><h3 data-hi="फ़ार्मासिस्ट जाँच">Pharmacist check</h3><p data-hi="लाइसेंसधारी फ़ार्मासिस्ट पैक करने से पहले हर पर्चा जाँचता है।">A licensed pharmacist checks every prescription before anything is packed.</p></div>
+    <div><h3 data-hi="नज़दीकी केमिस्ट">Nearest chemist</h3><p data-hi="आपके पास की पार्टनर फ़ार्मेसी दवा निकालकर पैक करती है।">The partner pharmacy closest to you picks and packs the order.</p></div>
+    <div><h3 data-hi="डिलीवरी">Delivery</h3><p data-hi="घर तक, या गाँव के पिकअप पॉइंट पर। फिर रीफ़िल के समय याद दिलाया जाता है।">To your door or your village pickup point, with a reminder when it is time to refill.</p></div>
+  </div>
+</div></section>
+
+<style>
+.cov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start;margin-top:36px}
+.dist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dist div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-weight:600}
+.dist div span{display:block;font-weight:500;font-size:13px;color:var(--mut)}
+.dist .first{background:var(--navy);color:#fff;border-color:var(--navy);grid-column:1/-1}.dist .first span{color:var(--mint)}
+.road div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:16px}
+.road b{font-size:15px}.road p{margin:2px 0 6px;font-size:15px;color:var(--mut)}
+.road i{display:block;height:12px;border-radius:99px;background:var(--teal)}
+@media(max-width:860px){.cov{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="coverage"><div class="w">
+  <p class="kick" data-hi="क्षेत्र">Coverage</p>
+  <h2 data-hi="पहले प्रयागराज, फिर पूरा उत्तर प्रदेश">Prayagraj first, then all of Uttar Pradesh</h2>
+  <p class="lead" data-hi="हम वहाँ शुरू कर रहे हैं जहाँ फ़ार्मेसी कम हैं: टियर 2 और टियर 3 शहर और उनके आस-पास के गाँव। महानगरों से शुरुआत नहीं।">We start where pharmacies are few: Tier 2 and Tier 3 towns and the villages around them. No metro-first launch.</p>
+  <div class="cov">
+    <div class="dist">
+      <div class="first" data-hi-html="प्रयागराज<span>शहर और आस-पास के 50 गाँव · पहले 6 महीने</span>">Prayagraj<span>City and 50 nearby villages · months 1–6</span></div>
+      <div data-hi-html="वाराणसी<span>महीने 7–12</span>">Varanasi<span>Months 7–12</span></div>
+      <div data-hi-html="प्रतापगढ़<span>महीने 7–12</span>">Pratapgarh<span>Months 7–12</span></div>
+      <div data-hi-html="कौशाम्बी<span>महीने 7–12</span>">Kaushambi<span>Months 7–12</span></div>
+      <div data-hi-html="मिर्ज़ापुर<span>महीने 7–12</span>">Mirzapur<span>Months 7–12</span></div>
+      <div data-hi-html="जौनपुर<span>महीने 7–12</span>">Jaunpur<span>Months 7–12</span></div>
+      <div data-hi-html="फ़तेहपुर<span>महीने 7–12</span>">Fatehpur<span>Months 7–12</span></div>
+    </div>
+    <div class="road">
+      <div><b data-hi="वर्ष 1">Year 1</b><span><p data-hi="प्रयागराज क्लस्टर · 7 शहर, 350 गाँव">Prayagraj cluster · 7 cities, 350 villages</p><i style="width:9%"></i></span></div>
+      <div><b data-hi="वर्ष 2">Year 2</b><span><p data-hi="शेष उत्तर प्रदेश · 20 शहर, 1,000 गाँव">Rest of Uttar Pradesh · 20 cities, 1,000 villages</p><i style="width:25%"></i></span></div>
+      <div><b data-hi="वर्ष 3">Year 3</b><span><p data-hi="बिहार, मध्य प्रदेश, राजस्थान · 40 शहर, 2,000+ गाँव">Bihar, Madhya Pradesh, Rajasthan · 40 cities, 2,000+ villages</p><i style="width:50%"></i></span></div>
+      <div><b data-hi="वर्ष 4–5">Years 4–5</b><span><p data-hi="उत्तर और मध्य भारत · 70 शहर, 4,000+ गाँव">North and central India · 70 cities, 4,000+ villages</p><i style="width:100%;background:var(--navy)"></i></span></div>
+      <p style="font-size:13px;color:var(--mut)" data-hi="बार गाँवों की संचयी संख्या दिखाते हैं। हर चरण पिछले क्लस्टर के मुनाफ़े में आने के बाद खुलेगा।">Bars show cumulative villages. Each step opens only after the previous cluster is profitable per order.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.partners{background:var(--navy);color:#fff}
+.partners .kick{color:var(--mint)}.partners .lead{color:#c8d8e2}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.pg div{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:20px;padding:26px}
+.pg h3{font-size:24px}.pg em{display:block;font-style:normal;color:var(--mint);font-weight:700;margin:6px 0 12px}
+.pg ul{margin:0;padding-left:18px;color:#d6e4ec}.pg li{margin:6px 0}
+@media(max-width:860px){.pg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="partners" id="partners"><div class="w">
+  <p class="kick" data-hi="साझेदार">Partners</p>
+  <h2 data-hi="तीन साझेदार, एक इकोसिस्टम">Three partners, one ecosystem</h2>
+  <p class="lead" data-hi="MedSetu स्वास्थ्य तकनीक और वितरण का एक इकोसिस्टम है, जिसे Bezond Hied संचालित करता है और Horizon की तकनीक चलाती है।">MedSetu is a healthcare technology and distribution ecosystem, powered by Bezond Hied and run on Horizon's technology.</p>
+  <div class="pg">
+    <div><h3>MedSetu</h3><em data-hi="संचालन">Operations</em><ul><li data-hi="फ़ार्मासिस्ट और ऑर्डर संचालन">Pharmacists and order handling</li><li data-hi="डिलीवरी और पिकअप पॉइंट">Delivery and pickup points</li><li data-hi="केमिस्ट सप्लाई और ग्राहक सेवा">Chemist supply and customer service</li></ul></div>
+    <div><h3>Bezond Hied</h3><em data-hi="द्वारा संचालित">Powered by</em><ul><li data-hi="सभी मेडिकल लाइसेंस">Holds all medical licences</li><li data-hi="मार्केटिंग और ब्रांड लॉन्च">Runs marketing and the brand launch</li><li data-hi="डॉक्टरों और फ़ार्मेसी की श्रृंखला बनाता है">Builds the chain of doctors and pharmacies</li></ul></div>
+    <div><h3>Horizon</h3><em data-hi="तकनीकी साझेदार">Technology partner</em><ul><li data-hi="ग्राहक ऐप और वेबसाइट">Customer app and website</li><li data-hi="फ़ार्मासिस्ट और एडमिन पैनल">Pharmacist and admin panel</li><li data-hi="नेटवर्क टूल और विश्लेषण">Network tools and analytics</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.join .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.join ul{margin:12px 0 0;padding-left:20px;color:var(--mut)}.join li{margin:6px 0}
+.join .note{margin-top:18px;font-size:14px;color:var(--mut);border-top:1px dashed var(--line);padding-top:14px}
+@media(max-width:700px){.join .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="join" id="join"><div class="w">
+  <p class="kick" data-hi="जुड़ें">Join us</p>
+  <h2 data-hi="केमिस्ट और डॉक्टर, MedSetu के साथ बढ़ें">Chemists and doctors, grow with MedSetu</h2>
+  <div class="grid">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3 data-hi="केमिस्ट के लिए">For chemists</h3>
+      <ul><li data-hi="भरोसेमंद होलसेल सप्लाई, क्रेडिट के साथ">Reliable wholesale supply with credit</li><li data-hi="MedSetu पिकअप पॉइंट बनकर हर स्थानीय ऑर्डर पर कमाई">Earn on every local order as a MedSetu pickup point</li><li data-hi="स्टॉक और ऑर्डर के लिए आसान ऐप">A simple app for stock and orders</li></ul>
+      <p class="note"><a class="btn" href="app/#partner" data-hi="केमिस्ट के रूप में जुड़ें">Join as a chemist</a></p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3 data-hi="डॉक्टर के लिए">For doctors</h3>
+      <ul><li data-hi="अपने क्लिनिक से ऑनलाइन मरीज़ देखें">Consult patients online from your clinic</li><li data-hi="आस-पास के गाँवों के मरीज़ों तक पहुँचें">Reach patients in nearby villages</li><li data-hi="डिजिटल पर्चा सीधे फ़ार्मेसी तक">Digital prescriptions go straight to the pharmacy</li></ul>
+      <p class="note"><a class="btn" href="app/#partner" data-hi="डॉक्टर के रूप में जुड़ें">Join as a doctor</a></p></div>
+  </div>
+</div></section>
+
+<style>
+.trust{background:var(--soft)}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:32px}
+.tl div{border-left:0}.tl b{display:block;font-size:18px;margin-bottom:6px}.tl p{margin:0;color:var(--mut);font-size:15px}
+.tl svg{width:30px;height:30px;stroke:var(--teal);fill:none;stroke-width:2;margin-bottom:10px}
+@media(max-width:800px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="trust"><div class="w">
+  <p class="kick" data-hi="भरोसा">Trust and safety</p>
+  <h2 data-hi="हर दवा, सही नियमों के साथ">Every medicine, by the rules</h2>
+  <div class="tl">
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><b data-hi="लाइसेंस के तहत">Fully licensed</b><p data-hi="Bezond Hied के मेडिकल लाइसेंस के तहत संचालन।">Operates under Bezond Hied's medical licences.</p></div>
+    <div><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M10 14l2 2 4-4"/></svg><b data-hi="पर्चे की जाँच">Prescription checked</b><p data-hi="पर्चे वाली दवा बिना मान्य पर्चे के नहीं बिकती।">No prescription medicine without a valid prescription.</p></div>
+    <div><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><b data-hi="डेटा सुरक्षित">Data protected</b><p data-hi="DPDP अधिनियम के अनुसार सहमति और भारत में डेटा भंडारण।">Consent and Indian data storage under the DPDP Act.</p></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/></svg><b data-hi="साफ़ कीमतें">Clear prices</b><p data-hi="MRP से कम कीमत, कोई छिपा शुल्क नहीं।">Prices at or below MRP, no hidden charges.</p></div>
+  </div>
+</div></section>
+
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1}.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);margin:10px 0 0;max-width:70ch}
+.faq .w{max-width:900px}
+</style>
+<section class="faq" id="faq"><div class="w">
+  <p class="kick" data-hi="सवाल">FAQ</p>
+  <h2 data-hi="अक्सर पूछे जाने वाले सवाल">Common questions</h2>
+  <div style="margin-top:24px">
+    <details><summary data-hi="MedSetu कहाँ उपलब्ध है?">Where is MedSetu available?</summary><p data-hi="पहले साल केवल उत्तर प्रदेश में: पहले प्रयागराज, फिर वाराणसी, प्रतापगढ़, कौशाम्बी, मिर्ज़ापुर, जौनपुर और फ़तेहपुर।">In the first year, Uttar Pradesh only: Prayagraj first, then Varanasi, Pratapgarh, Kaushambi, Mirzapur, Jaunpur and Fatehpur.</p></details>
+    <details><summary data-hi="क्या पर्चे वाली दवा के लिए पर्चा ज़रूरी है?">Do I need a prescription?</summary><p data-hi="हाँ। पर्चे वाली दवाओं के लिए मान्य पर्चे की फ़ोटो ज़रूरी है, और फ़ार्मासिस्ट उसे जाँचते हैं।">Yes, for prescription medicines. Upload a photo of a valid prescription and a pharmacist checks it before packing.</p></details>
+    <details><summary data-hi="डिलीवरी में कितना समय लगता है?">How long does delivery take?</summary><p data-hi="आमतौर पर 24 से 48 घंटे, घर तक या गाँव के पिकअप पॉइंट पर। ₹499 से ऊपर के ऑर्डर पर डिलीवरी मुफ़्त।">Usually 24 to 48 hours, to your door or village pickup point. Delivery is free on orders above ₹499.</p></details>
+    <details><summary data-hi="भुगतान कैसे करें?">How do I pay?</summary><p data-hi="डिलीवरी पर नकद या UPI। ऑनलाइन भुगतान जल्द शुरू होगा।">Cash or UPI on delivery. Online payment will follow.</p></details>
+    <details><summary data-hi="क्या ऐप हिंदी में है?">Is the app in Hindi?</summary><p data-hi="हाँ। पूरा ऐप और वेबसाइट हिंदी और अंग्रेज़ी दोनों में है।">Yes. The whole app and website work in both Hindi and English.</p></details>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--navy);color:#c8d8e2;padding:48px 0 28px}
+footer .w{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:30px}
+footer .logo b{color:#fff}footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer p{margin:4px 0;font-size:15px}footer a{text-decoration:none}
+.legal{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:18px;font-size:13px;color:#9fb2c2}
+@media(max-width:700px){footer .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="w">
+  <div><a class="logo" href="#top"><img src="assets/mark-light.png" alt=""><b>Med<i>Setu</i></b></a>
+    <p style="margin-top:12px" data-hi="तकनीक से जुड़ती स्वास्थ्य सेवा। स्वास्थ्य तकनीक और वितरण का इकोसिस्टम।">Connecting Healthcare Through Technology. A healthcare technology and distribution ecosystem.</p>
+    <p><strong style="color:#fff" data-hi="Bezond Hied द्वारा संचालित">Powered by Bezond Hied</strong></p><p data-hi="Horizon के साथ तकनीकी साझेदारी">In technology partnership with Horizon</p></div>
+  <div><h3 data-hi="जानें">Explore</h3><p><a href="#services" data-hi="सेवाएँ">Services</a></p><p><a href="#coverage" data-hi="क्षेत्र">Coverage</a></p><p><a href="#partners" data-hi="साझेदार">Partners</a></p><p><a href="#join" data-hi="पार्टनर बनें">Become a partner</a></p><p><a href="app/" data-hi="MedSetu ऐप">MedSetu app</a></p><p><a href="app/#chemist" data-hi="केमिस्ट ऐप">Chemist app</a>
+        <a href="app/#admin" data-hi="स्टाफ़ लॉगिन">Staff login</a></p></div>
+  <div><h3 data-hi="संपर्क">Contact</h3><p><strong style="color:#fff">Bezond Hied Private Limited</strong></p><p data-hi="109/11, जे.एल.एन. रोड, जॉर्ज टाउन, प्रयागराज (इलाहाबाद), उत्तर प्रदेश 211002">109/11, J.L.N. Road, George Town, Prayagraj (Allahabad), Uttar Pradesh 211002</p><p><a href="mailto:info@bezondhied.com">info@bezondhied.com</a></p><p data-hi="फ़ोन: लॉन्च से पहले जोड़ा जाएगा">Phone: to be added before launch</p></div>
+  <div class="legal" data-hi="© 2026 MedSetu, Bezond Hied Private Limited का एक उपक्रम (CIN U24290UP2020PTC126217, GSTIN 09AAICB8861B1ZK)। पंजीकृत कार्यालय: 109/11, जे.एल.एन. रोड, जॉर्ज टाउन, प्रयागराज, उत्तर प्रदेश 211002। पर्चे वाली दवाइयाँ केवल पंजीकृत डॉक्टर के मान्य पर्चे पर, Bezond Hied के लाइसेंस के तहत दी जाती हैं। ड्राफ़्ट वेबसाइट।">© 2026 MedSetu, an initiative of Bezond Hied Private Limited (CIN U24290UP2020PTC126217, GSTIN 09AAICB8861B1ZK). Registered office: 109/11, J.L.N. Road, George Town, Prayagraj, Uttar Pradesh 211002. Prescription medicines are dispensed only against a valid prescription from a registered medical practitioner, under licences held by Bezond Hied. Draft website.</div>
+</div></footer>
+
+<script>
+{
+  const els=[...document.querySelectorAll('[data-hi],[data-hi-html]')];
+  els.forEach(e=>{e.dataset.en=e.dataset.hiHtml!=null?e.innerHTML:e.textContent});
+  const btn=document.getElementById('lang');
+  let lang='en';try{lang=localStorage.getItem('medsetu_site_lang')||'en'}catch(x){}
+  function apply(){
+    document.documentElement.lang=lang==='hi'?'hi':'en-IN';
+    els.forEach(e=>{if(e.dataset.hiHtml!=null)e.innerHTML=lang==='hi'?e.dataset.hiHtml:e.dataset.en;else e.textContent=lang==='hi'?e.dataset.hi:e.dataset.en});
+    btn.textContent=lang==='hi'?'English':'हिंदी';
+  }
+  btn.addEventListener('click',()=>{lang=lang==='hi'?'en':'hi';try{localStorage.setItem('medsetu_site_lang',lang)}catch(x){}apply()});
+  apply();
+}
+</script>
+</body>
+</html>

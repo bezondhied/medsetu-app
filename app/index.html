@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedSetu online pharmacy</title>
+<meta name="claude:search" content="MedSetu, a bilingual Hindi and English online pharmacy web app and installable phone app for Prayagraj and nearby Uttar Pradesh towns and villages, similar to Tata 1mg. Shoppers order medicines, upload prescriptions, book lab tests and doctor consults, and track orders; staff use an admin panel for orders, prescription checks, inventory, partner chemists and partner sign-ups. Navy and teal design.">
+<meta name="description" content="MedSetu: medicines, lab tests and doctors for every town and village. Powered by Bezond Hied, in technology partnership with Horizon.">
+<meta name="theme-color" content="#0f273e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="banner" id="modeBanner" hidden></div>
+<div class="top"><div class="w"><span data-i18n="topLeft"></span><span><span data-i18n="topRight"></span></span></div></div>
+<header>
+  <div class="w hb">
+    <a class="logo" href="#medicines" aria-label="MedSetu home"><img src="assets/logo-mark.png" alt="" width="62" height="29"><span class="wm"><b>Med<i>Setu</i></b><small data-i18n="tagline"></small></span></a>
+    <button class="pin" id="pinBtn"><span data-i18n="deliverTo"></span><strong id="pinTxt"></strong></button>
+    <div class="sbox">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" data-i18n-ph="search" autocomplete="off" aria-label="Search">
+      <div class="sug" id="sug"></div>
+    </div>
+    <div class="hact">
+      <button id="langBtn" class="lang" aria-label="Change language"></button>
+      <button id="loginBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span id="userTxt"></span></button>
+      <button id="cartBtn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.4 11h10.8L21 8H6.3"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span data-i18n="cart"></span> <span class="cnt" id="cnt">0</span></button>
+    </div>
+  </div>
+  <nav><div class="w" id="nav"></div></nav>
+</header>
+
+<section class="hero" id="hero"><div class="w">
+  <div>
+    <h1 data-i18n="heroTitle"></h1>
+    <p data-i18n="heroText"></p>
+    <div class="hcta">
+      <button class="btn y" id="upHero" data-i18n="upload"></button>
+      <a class="btn o" href="#lab-tests" data-i18n="bookLab"></a>
+      <button class="btn o" id="installBtn" hidden data-i18n="install"></button>
+    </div>
+    <div class="trust">
+      <div><b data-i18n="t1"></b><span data-i18n="t1s"></span></div><div><b data-i18n="t2"></b><span data-i18n="t2s"></span></div>
+      <div><b data-i18n="t3"></b><span data-i18n="t3s"></span></div><div><b data-i18n="t4"></b><span data-i18n="t4s"></span></div>
+    </div>
+  </div>
+  <div class="hart">
+    <svg viewBox="0 0 420 300" aria-hidden="true">
+      <rect x="0" y="230" width="420" height="70" rx="14" fill="#ffffff1a"/>
+      <rect x="40" y="70" width="150" height="170" rx="14" fill="#fff"/><rect x="40" y="70" width="150" height="44" rx="14" fill="#09a696"/><rect x="40" y="100" width="150" height="14" fill="#09a696"/>
+      <path d="M80 145h24v-24h22v24h24v22h-24v24h-22v-24H80z" fill="#0f273e"/>
+      <g transform="translate(215 40) rotate(12)"><rect width="160" height="80" rx="12" fill="#d4f1eb"/><g fill="#fff" stroke="#86d3c4" stroke-width="2"><circle cx="28" cy="24" r="12"/><circle cx="62" cy="24" r="12"/><circle cx="96" cy="24" r="12"/><circle cx="130" cy="24" r="12"/><circle cx="28" cy="56" r="12"/><circle cx="62" cy="56" r="12"/><circle cx="96" cy="56" r="12"/></g></g>
+      <g transform="translate(220 160)"><rect x="30" y="0" width="90" height="62" rx="8" fill="#09a696"/><path d="M30 0h90v14H30z" fill="#07867a"/><path d="M0 70h150l20-30h22l-10 30" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="84" r="16" fill="#0f273e" stroke="#fff" stroke-width="5"/><circle cx="160" cy="84" r="16" fill="#0f273e" stroke="#fff" stroke-width="5"/></g>
+      <circle cx="372" cy="70" r="26" fill="#5fe0cb"/><path d="m360 70 9 9 16-18" stroke="#0f273e" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+</div></section>
+
+<main id="main"></main>
+
+<footer><div class="w">
+  <div><div class="logo"><img src="assets/logo-mark-light.png" alt="" width="62" height="29"><span class="wm"><b style="color:#fff">Med<i style="color:#5fe0cb">Setu</i></b><small style="color:#cfd8e8" data-i18n="tagline"></small></span></div>
+    <p data-i18n="footAbout"></p><p><strong data-i18n="powered"></strong></p><p data-i18n="techPartner"></p></div>
+  <div><h3 data-i18n="fServices"></h3><p><a href="#medicines" data-i18n="nav_medicines"></a></p><p><a href="#lab-tests" data-i18n="nav_labs"></a></p><p><a href="#doctors" data-i18n="nav_doctors"></a></p><p><a href="#partner" data-i18n="nav_partner"></a></p></div>
+  <div><h3 data-i18n="fHelp"></h3><p><a href="#orders" data-i18n="nav_orders"></a></p><p id="helpline"></p><p><a href="#chemist" data-i18n="nav_chemist"></a></p><p><a href="#admin" data-i18n="staffLogin"></a></p></div>
+  <div><h3 data-i18n="fPolicies"></h3><p>Terms of use</p><p>Privacy policy</p><p>Grievance officer</p><p><a href="mailto:info@bezondhied.com">info@bezondhied.com</a></p></div>
+  <div class="legal" data-i18n="legal"></div>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drw" id="drw" aria-label="Cart"><div class="dh"><h3 data-i18n="cartTitle"></h3><button class="x" data-close aria-label="Close">×</button></div><div class="db" id="cartBody"></div><div class="df" id="cartFoot"></div></aside>
+<div class="md" id="md" role="dialog" aria-modal="true"></div>
+<div class="toast" id="toast" role="status"></div>
+<input type="file" id="rxFile" accept="image/*" hidden>
+<input type="file" id="recFile" accept="image/*" hidden>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/chemist.js"></script>
+</body>
+</html>
